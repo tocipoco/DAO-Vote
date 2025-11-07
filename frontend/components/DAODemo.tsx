@@ -13,6 +13,8 @@ import { useState } from "react";
  *  - Proposal creation
  *  - Encrypted voting (Yes/No)
  *  - Vote result decryption
+ * 
+ * Uses FHEVM for privacy-preserving voting mechanism
  */
 export const DAODemo = () => {
   const { storage: fhevmDecryptionSignatureStorage } = useInMemoryStorage();
