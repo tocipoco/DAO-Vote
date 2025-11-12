@@ -7,6 +7,7 @@ import {SepoliaConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 /// @title Encrypted DAO Governance Contract
 /// @notice A privacy-preserving DAO governance system using FHEVM
 /// @dev All voting data is encrypted, only aggregated results are decrypted
+/// @author tocipoco
 contract EncryptedDAO is SepoliaConfig {
     // Proposal structure
     struct Proposal {
