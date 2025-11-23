@@ -13,8 +13,6 @@
   --gray-text: #64748b;
 }
 
-/* Color scheme for encrypted DAO interface */
-
 body {
   background-color: #ffffff;
   color: var(--dark-text);
